@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kababjees-FriedChicken</title>
+  <link rel="shortcut icon" href="./images/img.webp" type="image/x-icon">
+
+  <!-- libraries -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Staatliches&family=Luckiest+Guy&family=Raleway:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- animation css -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- custom css -->
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/form.css">
+  <style>
+    .side-menu.offcanvas{--bs-offcanvas-width:300px;background:#eee;font-family:'Poppins',sans-serif}
+    .side-menu .offcanvas-title{font-size:15px;font-weight:600}
+    .side-close{margin-left:auto;width:34px;height:34px;border:0;border-radius:50%;background:#f5f5f5}
+    .side-link{display:flex;align-items:center;gap:13px;padding:9px 15px;margin-bottom:6px;border-radius:12px;background:#f6f6f6;color:#111;font-size:14.5px;font-weight:500;text-decoration:none}
+    .side-link:hover{background:#fff;color:#e91e1e}
+    .side-footer{padding:12px;border-top:1px solid #ddd;text-align:center;font-size:20px}
+    .side-footer span{font-size:13px;letter-spacing:3px;margin:0 6px}
+    .side-footer .keenu{color:#6c5ce7}
+    .product-text{font-family:'Poppins',sans-serif}
+    /* category navbar */
+    #custom-nav>div{overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none}
+    #custom-nav>div::-webkit-scrollbar{display:none}
+    /* fonts */
+    .section-title, .product-title, .product-price, .app-title, .about-title,
+    .badge-star, .badge-rect, .card.border-danger .product-title,
+    .cat-name, #custom-nav .btn, .site-footer h5, .offcanvas-title {
+      font-family: 'Luckiest Guy', cursive !important;
+      font-weight: 400 !important;
+      letter-spacing: .3px;
+    }
+    /* body font */
+    body, button, input, .btn, .product-text {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- stars -->
+  <div id="stars" aria-hidden="true"></div>
+
+  <!-- top bar -->
+  <div class="topbar"></div>
+
+  <!-- header -->
+  <header class="container-fluid px-2 px-lg-5">
+
+    <!-- navbar -->
+    <nav class="nav-pill-box position-relative d-flex justify-content-between align-items-center px-2 px-sm-4">
+
+      <!-- left side -->
+      <div class="d-flex align-items-center gap-3">
+
+        <!-- location -->
+        <div class="dropdown">
+          <button class="location btn d-flex align-items-center gap-2 text-start rounded-3 py-1 px-2" data-bs-toggle="dropdown" aria-label="Change location">
+            <i class="bi bi-geo-alt-fill fs-3 text-danger"></i>
+            <!-- location text -->
+            <span class="d-none d-md-block">
+              <span class="d-block title-text">Change Location</span>
+              <span class="d-block small text-secondary">5 Star Chowrangi 5/A4</span>
+            </span>
+            <i class="bi bi-chevron-down small text-danger"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">5 Star Chowrangi 5/A4</a></li>
+            <li><a class="dropdown-item" href="#">Other location</a></li>
+          </ul>
+        </div>
+
+        <!-- divider -->
+        <div class="vr d-none d-xl-block"></div>
+
+        <!-- contact -->
+        <div class="d-none d-xl-flex align-items-center gap-2">
+          <span class="icon-box rounded-3 d-flex justify-content-center align-items-center"><i class="bi bi-phone"></i></span>
+          <div>
+            <div class="small-text fw-semibold text-dark">Contact us</div>
+            <a href="tel:021111666111" class="small text-dark text-decoration-none">021-111-666-111</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- logo -->
+      <a href="#" class="position-absolute start-50 translate-middle-x" style="top:0">
+        <img src="./images/logo.webp" alt="Your logo" class="logo position-absolute start-50 translate-middle-x">
+      </a>
+
+      <!-- right side -->
+      <div class="d-flex align-items-center gap-2 gap-sm-3">
+
+        <!-- complaint button -->
+        <a href="#" class="d-none d-xl-flex align-items-center gap-3 bg-white border border-danger-subtle rounded-3 shadow-sm py-1 px-2 text-dark text-decoration-none">
+          <span>
+            <span class="d-block title-text">Submit Your Complaint</span>
+            <span class="d-block small-text">From Complaint to Care – Share With Us.</span>
+          </span>
+          <span class="icon-box rounded-2 d-flex justify-content-center align-items-center"><i class="bi bi-card-text"></i></span>
+        </a>
+
+        <div class="vr d-none d-sm-block"></div>
+
+        <!-- cart -->
+        <a id="feedback" style="text-decoration:none;color:rgba(216,13,13,.875)" href="form.html" target="_blank">Feedback</a>
+        <a href="#" class="position-relative" aria-label="Cart">
+          <img src="./images/bucket.webp" alt="Cart" class="cart-img">
+          <span class="badge rounded-pill bg-danger position-absolute top-0 start-100 translate-middle">0</span>
+        </a>
+
+        <div class="vr d-none d-sm-block"></div>
+
+        <!-- menu button -->
+        <button class="icon-box btn rounded-3 p-0" id="menuBtn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideMenu" aria-label="Menu">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+      </div>
+    </nav>
+
+  </header>
+
+  <!-- side menu -->
+  <div class="offcanvas offcanvas-end side-menu" tabindex="-1" id="sideMenu" aria-labelledby="sideMenuTitle">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="sideMenuTitle">Kababjees Fried Chicken</h5>
+      <button type="button" class="side-close" data-bs-dismiss="offcanvas" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="offcanvas-body pt-1">
+    <a href="form.html" class="side-link"><i class="bi bi-chat-left"></i> Submit Your Complaint <i class="bi bi-box-arrow-up-right ms-auto"></i></a>
+    <a href="#" class="side-link"><i class="bi bi-geo-alt"></i> Our Locations <i class="bi bi-box-arrow-up-right ms-auto"></i></a>
+    <a href="#" class="side-link"><i class="bi bi-file-earmark-text"></i> Blogs <i class="bi bi-box-arrow-up-right ms-auto"></i></a>
+    <a href="#" class="side-link"><i class="bi bi-file-earmark-text"></i> Bank Discounts <i class="bi bi-box-arrow-up-right ms-auto"></i></a>
+    </div>
+    <div class="side-footer"><strong>indolj</strong> <span>FROM</span> <strong class="keenu">keenu</strong></div>
+  </div>
+
+  <!-- hero slider -->
+  <section class="container-fluid px-2 px-lg-5 mt-3">
+
+    <!-- slider -->
+    <div id="heroSlider" class="carousel slide rounded-4 overflow-hidden" data-bs-ride="carousel">
+
+      <!-- indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      </div>
+
+      <!-- slides -->
+      <div class="carousel-inner bg-secondary-subtle">
+
+        <!-- slide -->
+        <div class="carousel-item active" data-bs-interval="3000">
+          <!-- image -->
+          <img src="./images/hero1.webp" class="d-block w-100" alt="Hero banner 1">
+        </div>
+
+        <div class="carousel-item" data-bs-interval="3000">
+          <img src="./images/hero2.webp" class="d-block w-100" alt="Hero banner 2">
+        </div>
+      </div>
+
+      <!-- arrows -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- categories -->
+  <section class="container-fluid px-2 px-lg-5 mt-5">
+    <div class="d-flex align-items-center gap-1">
+
+      <!-- left arrow -->
+      <button class="btn btn-light rounded-circle flex-shrink-0" onclick="slideCategories(-1)" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+
+      <!-- category items -->
+      <div id="categories" class="d-flex overflow-auto flex-grow-1">
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart1.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Injected<br>Range</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart2.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Arabic<br>Delicacies</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart3.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Sando</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart5.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Exclusive<br>Deals</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart6.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Summer<br>Deals</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart7.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">New Arrival</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart4.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Meal Deals</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart8.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Premium<br>Burgers</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart9.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Lacha<br>Paratha<br>Burger</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart10.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Our<br>Signature<br>Roll Range</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart11.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Chicken<br>Buckets</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart12.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Wraps</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/caart13.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Kids Meals</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart14.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Sides</span></a>
+        <a href="#" class="cat-item text-center text-decoration-none px-2"><img src="./images/cart15.webp" alt="" class="cat-img rounded-4 mb-2"><span class="d-block cat-name">Drinks</span></a>
+      </div>
+
+      <button class="btn btn-light rounded-circle flex-shrink-0" onclick="slideCategories(1)" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- search bar -->
+  <section id="searchArea" class="container-fluid my-5">
+    <div class="row justify-content-center">
+      <div class="col-11 col-md-7 col-lg-4">
+
+        <!-- search box -->
+        <form class="d-flex align-items-center bg-white border rounded-pill shadow-sm p-2" role="search">
+          <span class="search-circle"><i class="bi bi-search"></i></span>
+          <!-- search input -->
+          <input type="search" class="form-control border-0 shadow-none" placeholder="Search for Injected Red Snapper..." aria-label="Search">
+          <button type="submit" class="search-circle border-0" aria-label="Search"><i class="bi bi-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- category buttons -->
+  <nav id="custom-nav" class="sticky-top bg-white py-2">
+    <div class="container-fluid px-3 px-lg-5 d-flex gap-2 overflow-auto">
+      <a href="#" class="btn btn-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Injected Range
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Arabic Delicacies
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Sando
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Exclusive Deals
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Summer Deals
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        New Arrival
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Meal Deals
+      </a>
+      <a href="#" class="btn btn-outline-danger rounded-pill btn-sm fw-semibold px-4 py-2 flex-shrink-0">
+        Premium Burgers
+      </a>
+    </div>
+  </nav>
+
+  <!-- popular items -->
+  <section class="container-fluid px-3 px-lg-5 mt-3 mb-5">
+
+    <h2 class="section-title mb-1">
+      🔥 Popular <span class="text-danger">Items</span>
+    </h2>
+    <p class="ms-4 ps-2">
+      Most Ordered Right Now
+    </p>
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card product-card border-0 h-100">
+          <img src="./images/p1.webp" class="card-img-top product-img" alt="Ultimate Crunch Feast">
+
+          <div class="card-body d-flex flex-column px-1 px-md-2">
+            <h3 class="product-title">
+              Ultimate Crunch Feast
+            </h3>
+
+            <!-- price and button -->
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-price">
+                Rs. 1590
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Ultimate Crunch Feast">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card product-card border-0 h-100">
+          <img src="./images/p2.webp" class="card-img-top product-img" alt="Family Combo 3">
+
+          <div class="card-body d-flex flex-column px-1 px-md-2">
+            <h3 class="product-title">
+              Family Combo 3
+            </h3>
+
+            <!-- price and button -->
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-price">
+                Rs. 2690
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Family Combo 3">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card product-card border-0 h-100">
+          <img src="./images/p3.webp" class="card-img-top product-img" alt="Chick N’ Crunch Burger">
+
+          <div class="card-body d-flex flex-column px-1 px-md-2">
+            <h3 class="product-title">
+              Chick N’ Crunch Burger
+            </h3>
+
+            <!-- price and button -->
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-price">
+                Rs. 320
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Burger">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card product-card border-0 h-100">
+          <img src="./images/p4.webp" class="card-img-top product-img" alt="The Majesty">
+
+          <div class="card-body d-flex flex-column px-1 px-md-2">
+            <h3 class="product-title">
+              The Majesty
+            </h3>
+
+            <!-- price and button -->
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-price">
+                Rs. 790
+              </span>
+              <button type="button" class="add-btn" aria-label="Add The Majesty">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- old cards section, hidden -->
+  <template>
+  <!-- banner -->
+  <section class="container-fluid px-3 px-lg-5 mb-4">
+    <img src="./images/banner1.webp" class="banner-img w-100 rounded-5" alt="Offer banner">
+  </section>
+
+  <!-- broast cards -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-md-3">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a1.webp" class="card-img-top product-img" alt="Arabic Broast Qtr Chest &amp; Wing">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Arabic Broast Qtr Chest &amp; Wing
+            </h3>
+
+            <p class="product-text">
+              Arabic injected broast (2 pieces – chest &amp; wing), served with fries, bun and sauce.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 850
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Qtr Chest &amp; Wing">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a2.webp" class="card-img-top product-img" alt="Arabic Broast Qtr Leg &amp; Thigh">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Arabic Broast Qtr Leg &amp; Thigh
+            </h3>
+
+            <p class="product-text">
+              Arabic injected broast (2 pieces – leg &amp; thigh), served with fries, bun and sauce.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 850
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Qtr Leg &amp; Thigh">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast3.jpg" class="card-img-top product-img" alt="Arabic Broast Half">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Arabic Broast Half
+            </h3>
+
+            <p class="product-text">
+              Arabic injected broast (4 pieces – chest, wing, thigh &amp; leg), served with fries, buns and sauces.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 1600
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Half">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast4.jpg" class="card-img-top product-img" alt="Arabic Broast Full">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Arabic Broast Full
+            </h3>
+
+            <p class="product-text">
+              Arabic injected broast (8 pieces – 2 chest, 2 wings, 2 thighs &amp; 2 legs), served with sides.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 3200
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Full">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast5.jpg" class="card-img-top product-img" alt="Product Name 5">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Product Name 5
+            </h3>
+
+            <p class="product-text">
+              Write a short description of this product here.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 0
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Product Name 5">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast6.jpg" class="card-img-top product-img" alt="Product Name 6">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Product Name 6
+            </h3>
+
+            <p class="product-text">
+              Write a short description of this product here.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 0
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Product Name 6">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast7.jpg" class="card-img-top product-img" alt="Product Name 7">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Product Name 7
+            </h3>
+
+            <p class="product-text">
+              Write a short description of this product here.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 0
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Product Name 7">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 8 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="broast8.jpg" class="card-img-top product-img" alt="Product Name 8">
+
+          <div class="card-body d-flex flex-column p-2">
+            <!-- title -->
+            <h3 class="product-title text-truncate">
+              Product Name 8
+            </h3>
+
+            <p class="product-text">
+              Write a short description of this product here.
+            </p>
+
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">
+                Rs. 0
+              </span>
+              <button type="button" class="add-btn" aria-label="Add Product Name 8">
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- pagination -->
+    <nav class="mt-4" aria-label="Product pages">
+      <ul class="pagination justify-content-center">
+        <li class="page-item disabled">
+          <a class="page-link">Previous</a>
+        </li>
+        <li class="page-item active" aria-current="page">
+          <a class="page-link" href="#">1</a>
+        </li>
+        <li class="page-item">
+          <a class="page-link" href="#">2</a>
+        </li>
+        <li class="page-item">
+          <a class="page-link" href="#">3</a>
+        </li>
+        <li class="page-item">
+          <a class="page-link" href="#">Next</a>
+        </li>
+      </ul>
+    </nav>
+  </section>
+  </template>
+
+  <!-- section 1 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner1.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 1" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a1.webp" class="card-img-top product-img" alt="Arabic Broast QTR Chest &amp; Wing" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Broast QTR Chest &amp; Wing</h3>
+            <p class="product-text">Arabic injected broast (2 pieces – chest &amp; wing), served with fries, Al Baik sauce and a dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast QTR Chest &amp; Wing"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a2.webp" class="card-img-top product-img" alt="Arabic Broast QTR Leg &amp; Thigh" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Broast QTR Leg &amp; Thigh</h3>
+            <p class="product-text">Arabic injected broast (2 pieces – leg &amp; thigh), served with fries, Al Baik sauce and a dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast QTR Leg &amp; Thigh"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a3.webp" class="card-img-top product-img" alt="Arabic Broast Half" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Broast Half</h3>
+            <p class="product-text">Arabic injected broast (4 pieces – chest, wing, thigh &amp; leg), served with fries, 2 Al Baik sauces and 2 dinner rolls.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1600</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Half"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a4.webp" class="card-img-top product-img" alt="Arabic Broast Full" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Broast Full</h3>
+            <p class="product-text">Arabic injected broast (8 pieces – 2 chest, 2 wings, 2 thighs &amp; 2 legs), served with fries, 4 Al Baik sauces and 4 dinner rolls.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 3200</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Broast Full"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a5.webp" class="card-img-top product-img" alt="Arabic Nuggets 6 Pcs" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Nuggets 6 Pcs</h3>
+            <p class="product-text">6 pieces of Arabic nuggets served with fries, Al Baik sauce and a dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Nuggets 6 Pcs"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/a6.webp" class="card-img-top product-img" alt="Injected Chicken Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Injected Chicken Burger</h3>
+            <p class="product-text">Injected chicken patty served in a burger bun.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add Injected Chicken Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 2 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5" id="banner2">
+
+    <!-- banner -->
+    <img src="./images/banner2.webp" class="banner-img w-100 h-100 mb-4" alt="Banner 2" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/b1.webp" class="card-img-top product-img" alt="Smoky Fried Chicken Mandi" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Smoky Fried Chicken Mandi</h3>
+            <p class="product-text">Smoky BBQ chicken on Mandi rice with omelette and raita.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1250</span>
+              <button type="button" class="add-btn" aria-label="Add Smoky Fried Chicken Mandi"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/b2.webp" class="card-img-top product-img" alt="Spicy Fried Chicken Madabee" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Fried Chicken Madabee</h3>
+            <p class="product-text">Crispy chicken in Madabee sauce on Mandi rice.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1190</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Fried Chicken Madabee"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/b3.webp" class="card-img-top product-img" alt="Fried Fish Mandi" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Fried Fish Mandi</h3>
+            <p class="product-text">Golden fried fish on aromatic Mandi rice.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1520</span>
+              <button type="button" class="add-btn" aria-label="Add Fried Fish Mandi"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/b4.webp" class="card-img-top product-img" alt="Smoky Fried Chicken Mandi" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Smoky Fried Chicken Mandi</h3>
+            <p class="product-text">Smoky BBQ chicken on Mandi rice with omelette and raita.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1250</span>
+              <button type="button" class="add-btn" aria-label="Add Smoky Fried Chicken Mandi"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/b5.webp" class="card-img-top product-img" alt="Spicy Fried Chicken Madabee" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Fried Chicken Madabee</h3>
+            <p class="product-text">Crispy chicken in Madabee sauce on Mandi rice.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1190</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Fried Chicken Madabee"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 3 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner3.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 3" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s1.webp" class="card-img-top product-img" alt="Herb &amp; Mint Chicken Sando" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Herb &amp; Mint Chicken Sando</h3>
+            <p class="product-text">Crispy fillet with herbs, mint and creamy sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Herb &amp; Mint Chicken Sando"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s2.webp" class="card-img-top product-img" alt="Nashville + Herb &amp; Mint Sando" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Nashville + Herb &amp; Mint Sando</h3>
+            <p class="product-text">One Nashville sando and one Herb &amp; Mint sando.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1300</span>
+              <button type="button" class="add-btn" aria-label="Add Nashville + Herb &amp; Mint Sando"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s2.webp" class="card-img-top product-img" alt="2 Herb &amp; Mint Sandos" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Herb &amp; Mint Sandos</h3>
+            <p class="product-text">Two Herb &amp; Mint chicken sandos.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1300</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Herb &amp; Mint Sandos"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s2.webp" class="card-img-top product-img" alt="2 Nashville Sandos" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Nashville Sandos</h3>
+            <p class="product-text">Two Nashville chicken sandos.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1300</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Nashville Sandos"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s2.webp" class="card-img-top product-img" alt="Herb &amp; Mint Chicken Sando" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Herb &amp; Mint Chicken Sando</h3>
+            <p class="product-text">Crispy fillet with herbs, mint and creamy sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Herb &amp; Mint Chicken Sando"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 4 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner4.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 4" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ex1.webp" class="card-img-top product-img" alt="Celebration Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Celebration Deal</h3>
+            <p class="product-text">Chick N’ Crunch, chicken piece and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 620</span>
+              <button type="button" class="add-btn" aria-label="Add Celebration Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ex2.webp" class="card-img-top product-img" alt="2 Chick N’ Crunch + Drinks" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Chick N’ Crunch + Drinks</h3>
+            <p class="product-text">Two burgers with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 610</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Chick N’ Crunch + Drinks"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 5 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner5.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 5" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c1.webp" class="card-img-top product-img" alt="Flavor Craver" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Flavor Craver</h3>
+            <p class="product-text">Zenga burger, chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1050</span>
+              <button type="button" class="add-btn" aria-label="Add Flavor Craver"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c2.webp" class="card-img-top product-img" alt="Ultimate Crunch Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Ultimate Crunch Feast</h3>
+            <p class="product-text">2 Zenga burgers, 2 chicken pc, fries and drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1590</span>
+              <button type="button" class="add-btn" aria-label="Add Ultimate Crunch Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c3.webp" class="card-img-top product-img" alt="9 Pcs Crispy Fried Chicken" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">9 Pcs Crispy Fried Chicken</h3>
+            <p class="product-text">Nine pieces of crispy fried chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2090</span>
+              <button type="button" class="add-btn" aria-label="Add 9 Pcs Crispy Fried Chicken"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c4.webp" class="card-img-top product-img" alt="Family Feast for 4" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Feast for 4</h3>
+            <p class="product-text">4 burgers, 4 chicken pc, rolls and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2250</span>
+              <button type="button" class="add-btn" aria-label="Add Family Feast for 4"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c5.webp" class="card-img-top product-img" alt="2 Pc Meal Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Pc Meal Deal</h3>
+            <p class="product-text">2 pc chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 750</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Pc Meal Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c6.webp" class="card-img-top product-img" alt="2PC Combo" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2PC Combo</h3>
+            <p class="product-text">2 pc chicken, fries, dinner roll and sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 670</span>
+              <button type="button" class="add-btn" aria-label="Add 2PC Combo"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c7.webp" class="card-img-top product-img" alt="5 Pc Chicken Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">5 Pc Chicken Feast</h3>
+            <p class="product-text">5 pc chicken, large fries and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1390</span>
+              <button type="button" class="add-btn" aria-label="Add 5 Pc Chicken Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 8 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c8.webp" class="card-img-top product-img" alt="6 Chicken Strips Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">6 Chicken Strips Deal</h3>
+            <p class="product-text">6 strips, fries, 2 dips and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1040</span>
+              <button type="button" class="add-btn" aria-label="Add 6 Chicken Strips Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 9 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/c9.webp" class="card-img-top product-img" alt="Family Combo 3" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Combo 3</h3>
+            <p class="product-text">4 Zenga burgers, 4 chicken pieces and more.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2690</span>
+              <button type="button" class="add-btn" aria-label="Add Family Combo 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 6 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner6.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 6" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/p1.webp" class="card-img-top product-img" alt="The Majesty" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">The Majesty</h3>
+            <p class="product-text">Double crispy chicken patty burger.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add The Majesty"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/p2.webp" class="card-img-top product-img" alt="Chick N’ Crunch Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Burger</h3>
+            <p class="product-text">Crispy burger made with chest chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 320</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/p3.webp" class="card-img-top product-img" alt="Siracha Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger</h3>
+            <p class="product-text">Spicy chicken fillet burger with lettuce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 480</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-rect">Popular</span>
+          <img src="./images/p4.webp" class="card-img-top product-img" alt="Injected Chicken Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Injected Chicken Burger</h3>
+            <p class="product-text">Injected chicken patty in a burger bun.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add Injected Chicken Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/s3.webp" class="card-img-top product-img" alt="Chick N’ Crunch Meal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Meal</h3>
+            <p class="product-text">Burger with regular fries and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 590</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Meal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">Best<br>Seller</span>
+          <img src="./images/c7.webp" class="card-img-top product-img" alt="Spicy Gigantic Burrito" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Gigantic Burrito</h3>
+            <p class="product-text">Chicken, fries, jalapeños and sauces in a tortilla.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 690</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Gigantic Burrito"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 7 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner8.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 7" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m1.webp" class="card-img-top product-img" alt="Golden Crunch Lacha Paratha" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Golden Crunch Lacha Paratha</h3>
+            <p class="product-text">Crispy chicken patty, lettuce and mayo in lacha paratha.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 800</span>
+              <button type="button" class="add-btn" aria-label="Add Golden Crunch Lacha Paratha"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m2.webp" class="card-img-top product-img" alt="Saucy Chatkara Lacha Paratha" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Saucy Chatkara Lacha Paratha</h3>
+            <p class="product-text">Crunchy chicken in spicy Chatkara sauce and mayo.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 800</span>
+              <button type="button" class="add-btn" aria-label="Add Saucy Chatkara Lacha Paratha"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m3.webp" class="card-img-top product-img" alt="Beef Smash Lacha Paratha" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Beef Smash Lacha Paratha</h3>
+            <p class="product-text">Beef patty, cheese and onions in lacha paratha.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 920</span>
+              <button type="button" class="add-btn" aria-label="Add Beef Smash Lacha Paratha"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m4.webp" class="card-img-top product-img" alt="2 Golden Crunch Parathas + Drinks" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Golden Crunch Parathas + Drinks</h3>
+            <p class="product-text">Two Golden Crunch parathas with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1400</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Golden Crunch Parathas + Drinks"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m5.webp" class="card-img-top product-img" alt="Chatkara + Golden Paratha Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chatkara + Golden Paratha Deal</h3>
+            <p class="product-text">One of each paratha with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1400</span>
+              <button type="button" class="add-btn" aria-label="Add Chatkara + Golden Paratha Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 8 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner7.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 8" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/m6.webp" class="card-img-top product-img" alt="2PC Combo" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2PC Combo</h3>
+            <p class="product-text">2 pc chicken, fries, dinner roll and sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 670</span>
+              <button type="button" class="add-btn" aria-label="Add 2PC Combo"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c1.webp" class="card-img-top product-img" alt="2 Pc Meal Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Pc Meal Deal</h3>
+            <p class="product-text">2 pc chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 750</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Pc Meal Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c3.webp" class="card-img-top product-img" alt="Flavor Craver" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Flavor Craver</h3>
+            <p class="product-text">Zenga burger, chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1050</span>
+              <button type="button" class="add-btn" aria-label="Add Flavor Craver"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c4.webp" class="card-img-top product-img" alt="5 Pc Chicken Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">5 Pc Chicken Feast</h3>
+            <p class="product-text">5 pc chicken, large fries and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1390</span>
+              <button type="button" class="add-btn" aria-label="Add 5 Pc Chicken Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c5.webp" class="card-img-top product-img" alt="Ultimate Crunch Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Ultimate Crunch Feast</h3>
+            <p class="product-text">2 Zenga burgers, 2 chicken pc, fries and drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1590</span>
+              <button type="button" class="add-btn" aria-label="Add Ultimate Crunch Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c6.webp" class="card-img-top product-img" alt="9 Pcs Crispy Fried Chicken" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">9 Pcs Crispy Fried Chicken</h3>
+            <p class="product-text">Nine pieces of crispy fried chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2090</span>
+              <button type="button" class="add-btn" aria-label="Add 9 Pcs Crispy Fried Chicken"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c7.webp" class="card-img-top product-img" alt="Family Feast for 4" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Feast for 4</h3>
+            <p class="product-text">4 burgers, 4 chicken pc, rolls and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2250</span>
+              <button type="button" class="add-btn" aria-label="Add Family Feast for 4"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 8 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/c8.webp" class="card-img-top product-img" alt="6 Chicken Strips Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">6 Chicken Strips Deal</h3>
+            <p class="product-text">6 strips, fries, 2 dips and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1040</span>
+              <button type="button" class="add-btn" aria-label="Add 6 Chicken Strips Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 9 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/bbanner9.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 9" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/l1.webp" class="card-img-top product-img" alt="2 Golden Crunch Parathas + Drinks" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Golden Crunch Parathas + Drinks</h3>
+            <p class="product-text">Two Golden Crunch parathas with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1400</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Golden Crunch Parathas + Drinks"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/l3.webp" class="card-img-top product-img" alt="Chatkara + Golden Paratha Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chatkara + Golden Paratha Deal</h3>
+            <p class="product-text">One of each paratha with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1400</span>
+              <button type="button" class="add-btn" aria-label="Add Chatkara + Golden Paratha Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/l3.webp" class="card-img-top product-img" alt="Chatkara + Beef Smash Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chatkara + Beef Smash Deal</h3>
+            <p class="product-text">One of each paratha with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1450</span>
+              <button type="button" class="add-btn" aria-label="Add Chatkara + Beef Smash Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/l4.webp" class="card-img-top product-img" alt="Beef Smash Lacha Paratha" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Beef Smash Lacha Paratha</h3>
+            <p class="product-text">Beef patty, cheese and onions in lacha paratha.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 920</span>
+              <button type="button" class="add-btn" aria-label="Add Beef Smash Lacha Paratha"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 10 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner10.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 10" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/r1.webp" class="card-img-top product-img" alt="Spicy Gigantic Burrito" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Gigantic Burrito</h3>
+            <p class="product-text">Chicken, fries, jalapeños and sauces in a tortilla.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 690</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Gigantic Burrito"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/r2.webp" class="card-img-top product-img" alt="Crunchy Cheesy Overloaded Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Crunchy Cheesy Overloaded Fries</h3>
+            <p class="product-text">Fries loaded with crunchy chicken and cheese.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Crunchy Cheesy Overloaded Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-rect">House Favourite</span>
+          <img src="./images/r1.webp" class="card-img-top product-img" alt="Spicy Gigantic Burrito" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Gigantic Burrito</h3>
+            <p class="product-text">Chicken, fries, jalapeños and sauces in a tortilla.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 690</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Gigantic Burrito"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/r2.webp" class="card-img-top product-img" alt="Crunchy Cheesy Overloaded Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Crunchy Cheesy Overloaded Fries</h3>
+            <p class="product-text">Fries loaded with crunchy chicken and cheese.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Crunchy Cheesy Overloaded Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 11 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner11.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 11" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f1.webp" class="card-img-top product-img" alt="Chick N’ Crunch Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Burger</h3>
+            <p class="product-text">Crispy burger made with chest chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 320</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/f2.webp" class="card-img-top product-img" alt="Chick N’ Crunch + Drink" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch + Drink</h3>
+            <p class="product-text">Chick N’ Crunch burger with a regular drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 410</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch + Drink"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f3.webp" class="card-img-top product-img" alt="Chick N’ Crunch Meal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Meal</h3>
+            <p class="product-text">Burger with regular fries and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 590</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Meal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/f4.webp" class="card-img-top product-img" alt="Siracha Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger</h3>
+            <p class="product-text">Spicy chicken fillet burger with lettuce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 480</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f1.webp" class="card-img-top product-img" alt="Siracha Burger + Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger + Fries</h3>
+            <p class="product-text">Siracha burger with regular fries.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 580</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger + Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/f4.webp" class="card-img-top product-img" alt="Siracha Burger Meal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger Meal</h3>
+            <p class="product-text">Siracha burger with fries and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 630</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger Meal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f3.webp" class="card-img-top product-img" alt="Injected Chicken Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Injected Chicken Burger</h3>
+            <p class="product-text">Injected chicken patty in a burger bun.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add Injected Chicken Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 8 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f2.webp" class="card-img-top product-img" alt="The Majesty" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">The Majesty</h3>
+            <p class="product-text">Double crispy chicken patty burger.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add The Majesty"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 9 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/f4.webp" class="card-img-top product-img" alt="2 Chick N’ Crunch + Drinks" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Chick N’ Crunch + Drinks</h3>
+            <p class="product-text">Two burgers with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 610</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Chick N’ Crunch + Drinks"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 10 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/z1.webp" class="card-img-top product-img" alt="Celebration Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Celebration Deal</h3>
+            <p class="product-text">Chick N’ Crunch, chicken piece and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 620</span>
+              <button type="button" class="add-btn" aria-label="Add Celebration Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 12 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner12.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 12" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z2.webp" class="card-img-top product-img" alt="2 Pc Meal Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Pc Meal Deal</h3>
+            <p class="product-text">2 pc chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 750</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Pc Meal Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z1.webp" class="card-img-top product-img" alt="2PC Combo" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2PC Combo</h3>
+            <p class="product-text">2 pc chicken, fries, dinner roll and sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 670</span>
+              <button type="button" class="add-btn" aria-label="Add 2PC Combo"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z3.webp" class="card-img-top product-img" alt="5 Pc Chicken Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">5 Pc Chicken Feast</h3>
+            <p class="product-text">5 pc chicken, large fries and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1390</span>
+              <button type="button" class="add-btn" aria-label="Add 5 Pc Chicken Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z4.webp" class="card-img-top product-img" alt="Flavor Craver" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Flavor Craver</h3>
+            <p class="product-text">Zenga burger, chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1050</span>
+              <button type="button" class="add-btn" aria-label="Add Flavor Craver"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z5.webp" class="card-img-top product-img" alt="Ultimate Crunch Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Ultimate Crunch Feast</h3>
+            <p class="product-text">2 Zenga burgers, 2 chicken pc, fries and drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1590</span>
+              <button type="button" class="add-btn" aria-label="Add Ultimate Crunch Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z6.webp" class="card-img-top product-img" alt="Family Feast for 4" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Feast for 4</h3>
+            <p class="product-text">4 burgers, 4 chicken pc, rolls and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2250</span>
+              <button type="button" class="add-btn" aria-label="Add Family Feast for 4"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/z7.webp" class="card-img-top product-img" alt="Family Combo 3" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Combo 3</h3>
+            <p class="product-text">4 Zenga burgers, 4 chicken pieces and more.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2690</span>
+              <button type="button" class="add-btn" aria-label="Add Family Combo 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 13 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner13.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 13" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/g1.webp" class="card-img-top product-img" alt="The Majesty" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">The Majesty</h3>
+            <p class="product-text">Double crispy chicken patty burger.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add The Majesty"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">Best<br>Seller</span>
+          <img src="./images/g2.webp" class="card-img-top product-img" alt="Ultimate Crunch Feast" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Ultimate Crunch Feast</h3>
+            <p class="product-text">2 Zenga burgers, 2 chicken pc, fries and drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1590</span>
+              <button type="button" class="add-btn" aria-label="Add Ultimate Crunch Feast"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-rect">Popular</span>
+          <img src="./images/g3.webp" class="card-img-top product-img" alt="Flavor Craver" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Flavor Craver</h3>
+            <p class="product-text">Zenga burger, chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1050</span>
+              <button type="button" class="add-btn" aria-label="Add Flavor Craver"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-rect">House Favourite</span>
+          <img src="./images/g4.webp" class="card-img-top product-img" alt="Chick N’ Crunch Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Burger</h3>
+            <p class="product-text">Crispy burger made with chest chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 320</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <span class="badge-star">New<br>Arrival</span>
+          <img src="./images/g5.webp" class="card-img-top product-img" alt="Family Combo 3" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Family Combo 3</h3>
+            <p class="product-text">4 Zenga burgers, 4 chicken pieces and more.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 2690</span>
+              <button type="button" class="add-btn" aria-label="Add Family Combo 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 14 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner14.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 14" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/w1.webp" class="card-img-top product-img" alt="Plain Crispy Wings" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Plain Crispy Wings</h3>
+            <p class="product-text">Crispy fried chicken wings.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 640</span>
+              <button type="button" class="add-btn" aria-label="Add Plain Crispy Wings"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/w2.webp" class="card-img-top product-img" alt="Arabic Nuggets 6 Pcs" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Nuggets 6 Pcs</h3>
+            <p class="product-text">Nuggets with fries, sauce and dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Nuggets 6 Pcs"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/w3.webp" class="card-img-top product-img" alt="Spicy Chicken Tenders" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Chicken Tenders</h3>
+            <p class="product-text">Crispy spicy chicken tenders.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 990</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Chicken Tenders"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 15 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner15.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 15" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ice1.webp" class="card-img-top product-img" alt="Crunchy Cheesy Overloaded Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Crunchy Cheesy Overloaded Fries</h3>
+            <p class="product-text">Fries loaded with crunchy chicken and cheese.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Crunchy Cheesy Overloaded Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ice2.webp" class="card-img-top product-img" alt="Plain Crispy Wings" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Plain Crispy Wings</h3>
+            <p class="product-text">Crispy fried chicken wings.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 640</span>
+              <button type="button" class="add-btn" aria-label="Add Plain Crispy Wings"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ice3.webp" class="card-img-top product-img" alt="Arabic Nuggets 6 Pcs" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Nuggets 6 Pcs</h3>
+            <p class="product-text">Nuggets with fries, sauce and dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Nuggets 6 Pcs"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/ice1.webp" class="card-img-top product-img" alt="Spicy Chicken Tenders" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Chicken Tenders</h3>
+            <p class="product-text">Crispy spicy chicken tenders.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 990</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Chicken Tenders"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 16 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner16.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 16" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/k1.webp" class="card-img-top product-img" alt="Spicy Chicken Tenders" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Spicy Chicken Tenders</h3>
+            <p class="product-text">Crispy spicy chicken tenders.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 990</span>
+              <button type="button" class="add-btn" aria-label="Add Spicy Chicken Tenders"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/k2.webp" class="card-img-top product-img" alt="6 Chicken Strips Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">6 Chicken Strips Deal</h3>
+            <p class="product-text">6 strips, fries, 2 dips and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1040</span>
+              <button type="button" class="add-btn" aria-label="Add 6 Chicken Strips Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/k3.webp" class="card-img-top product-img" alt="Plain Crispy Wings" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Plain Crispy Wings</h3>
+            <p class="product-text">Crispy fried chicken wings.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 640</span>
+              <button type="button" class="add-btn" aria-label="Add Plain Crispy Wings"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/k4.webp" class="card-img-top product-img" alt="Arabic Nuggets 6 Pcs" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Arabic Nuggets 6 Pcs</h3>
+            <p class="product-text">Nuggets with fries, sauce and dinner roll.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 850</span>
+              <button type="button" class="add-btn" aria-label="Add Arabic Nuggets 6 Pcs"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/k1.webp" class="card-img-top product-img" alt="Crunchy Cheesy Overloaded Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Crunchy Cheesy Overloaded Fries</h3>
+            <p class="product-text">Fries loaded with crunchy chicken and cheese.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 720</span>
+              <button type="button" class="add-btn" aria-label="Add Crunchy Cheesy Overloaded Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 17 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner17.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 17" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n1.webp" class="card-img-top product-img" alt="Chick N’ Crunch Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Burger</h3>
+            <p class="product-text">Crispy burger made with chest chicken.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 320</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n2.webp" class="card-img-top product-img" alt="Siracha Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger</h3>
+            <p class="product-text">Spicy chicken fillet burger with lettuce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 480</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n3.webp" class="card-img-top product-img" alt="Injected Chicken Burger" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Injected Chicken Burger</h3>
+            <p class="product-text">Injected chicken patty in a burger bun.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add Injected Chicken Burger"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n4.webp" class="card-img-top product-img" alt="The Majesty" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">The Majesty</h3>
+            <p class="product-text">Double crispy chicken patty burger.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 790</span>
+              <button type="button" class="add-btn" aria-label="Add The Majesty"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n5.webp" class="card-img-top product-img" alt="Chick N’ Crunch Meal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch Meal</h3>
+            <p class="product-text">Burger with regular fries and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 590</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch Meal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/n1.webp" class="card-img-top product-img" alt="Siracha Burger Meal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger Meal</h3>
+            <p class="product-text">Siracha burger with fries and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 630</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger Meal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 18 -->
+  <section class="container-fluid px-3 px-lg-5 mb-5">
+
+    <!-- banner -->
+    <img src="./images/banner18.webp" class="banner-img w-100 rounded-5 mb-4" alt="Banner 18" loading="lazy">
+
+    <!-- cards -->
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+
+      <!-- card 1 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j1.webp" class="card-img-top product-img" alt="2 Chick N’ Crunch + Drinks" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Chick N’ Crunch + Drinks</h3>
+            <p class="product-text">Two burgers with two drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 610</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Chick N’ Crunch + Drinks"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j2.webp" class="card-img-top product-img" alt="Celebration Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Celebration Deal</h3>
+            <p class="product-text">Chick N’ Crunch, chicken piece and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 620</span>
+              <button type="button" class="add-btn" aria-label="Add Celebration Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 3 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j3.webp" class="card-img-top product-img" alt="Chick N’ Crunch + Drink" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Chick N’ Crunch + Drink</h3>
+            <p class="product-text">Chick N’ Crunch burger with a regular drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 410</span>
+              <button type="button" class="add-btn" aria-label="Add Chick N’ Crunch + Drink"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 4 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j4.webp" class="card-img-top product-img" alt="Siracha Burger + Fries" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">Siracha Burger + Fries</h3>
+            <p class="product-text">Siracha burger with regular fries.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 580</span>
+              <button type="button" class="add-btn" aria-label="Add Siracha Burger + Fries"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 5 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j5.webp" class="card-img-top product-img" alt="2 Pc Meal Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2 Pc Meal Deal</h3>
+            <p class="product-text">2 pc chicken, fries, coleslaw and drink.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 750</span>
+              <button type="button" class="add-btn" aria-label="Add 2 Pc Meal Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 6 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j6.webp" class="card-img-top product-img" alt="2PC Combo" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">2PC Combo</h3>
+            <p class="product-text">2 pc chicken, fries, dinner roll and sauce.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 670</span>
+              <button type="button" class="add-btn" aria-label="Add 2PC Combo"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card 7 -->
+      <div class="col">
+        <div class="card border-danger rounded-4 h-100 p-1">
+          <img src="./images/j3.webp" class="card-img-top product-img" alt="6 Chicken Strips Deal" loading="lazy">
+          <div class="card-body d-flex flex-column p-2">
+            <h3 class="product-title text-truncate">6 Chicken Strips Deal</h3>
+            <p class="product-text">6 strips, fries, 2 dips and 2 drinks.</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="product-title mb-0">Rs. 1040</span>
+              <button type="button" class="add-btn" aria-label="Add 6 Chicken Strips Deal"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- section 19 -->
+  <section class="container-fluid px-3 px-lg-5 my-5">
+    <!-- app banner -->
+    <div class="app-banner position-relative d-flex flex-column flex-md-row align-items-center text-white">
+
+      <div class="app-text text-center text-md-start">
+        <h2 class="app-title">
+          Order Faster.<br>Eat Sooner.
+        </h2>
+        <p>
+          Download the Kababjees Fried Chicken App for exclusive deals,
+          real-time order tracking, and seamless reordering.
+        </p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+          <a href="#" class="store-btn btn btn-dark d-flex align-items-center gap-2">
+            <i class="bi bi-apple fs-3"></i>
+            <span class="text-start lh-1">
+              <small class="d-block">Download on the</small>
+              <span class="fs-5">App Store</span>
+            </span>
+          </a>
+          <a href="#" class="store-btn btn btn-dark d-flex align-items-center gap-2">
+            <i class="bi bi-google-play fs-3"></i>
+            <span class="text-start lh-1">
+              <small class="d-block">GET IT ON</small>
+              <span class="fs-5">Google Play</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- app images -->
+      <img src="./images/img.webp" class="app-art" alt="Mobile app">
+      <img src="./images/mobile.webp" class="mobile" alt="Mobile app">
+    </div>
+  </section>
+
+  <!-- about -->
+  <section class="about container py-4 text-center">
+    <h2 class="about-title">
+      Kababjees Fried Chicken – Redefining the fast-food experience with its exceptional fried chicken
+    </h2>
+    <p>
+      This haven for fried chicken enthusiasts serves up an array of tantalizing options, featuring a menu that boasts the crispiest and most flavorful chicken in the city. At Kababjees Fried Chicken, each dish is a masterpiece, from the classic Crispy Chicken to the ever-popular Crispy Zenga Burger.
+    </p>
+
+    <!-- more text -->
+    <div class="collapse show" id="moreText">
+      <p class="mt-4">
+        Our Kababjees Fried Chicken menu is carefully curated to ensure every bite is a delightful experience. Whether you're craving Crispy Chicken Wings or the best fried chicken in Karachi, our menu is designed to cater to all tastes. What sets us apart is our dedication to quality and flavor, making us a standout choice for fried chicken in Karachi.
+      </p>
+      <p class="mt-4">
+        Convenience is a key in today's fast-paced world. Kababjees Fried Chicken’s delivery is swift and reliable, ensuring that your meal arrives hot, fresh, and ready to delight your taste buds. With exciting fried chicken deals, we offer great value, making our mouth-watering chicken accessible to everyone.
+      </p>
+      <p class="mt-4">
+        At Kababjees Fried Chicken, we're committed to offering the most delicious crispy fried chicken that Karachi loves. So what are you waiting for? ORDER NOW and enjoy the best fried chicken in the city.
+      </p>
+    </div>
+
+    <button class="btn btn-sm border-0 fw-semibold show-btn" data-bs-toggle="collapse" data-bs-target="#moreText" aria-expanded="true">
+    </button>
+  </section>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container-fluid px-4">
+      <!-- footer columns -->
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 text-center text-md-start">
+
+        <div class="col text-center">
+          <img src="./images/logo.webp" class="footer-logo img-fluid" alt="Logo">
+        </div>
+
+        <div class="col footer-col">
+          <h5 class="fw-bold mb-4">Contact us</h5>
+          <p class="d-flex gap-3 justify-content-center justify-content-md-start">
+            <i class="bi bi-telephone-outbound-fill text-danger"></i>
+            <a href="tel:021111666111">021-111-666-111</a>
+          </p>
+          <p class="d-flex gap-3 justify-content-center justify-content-md-start">
+            <i class="bi bi-geo-alt-fill text-danger"></i>
+            <span>W2RW+83W, Block D North Nazimabad Town, Karachi, Karachi City, Sindh</span>
+          </p>
+        </div>
+
+        <div class="col footer-col">
+          <h5 class="fw-bold mb-4">Follow us</h5>
+          <div class="d-flex gap-3 justify-content-center justify-content-md-start fs-4">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook text-danger"></i></a>
+            <span class="text-secondary">|</span>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram text-danger"></i></a>
+          </div>
+        </div>
+
+        <div class="col footer-col">
+          <h5 class="fw-bold mb-4">Help</h5>
+          <ul class="list-unstyled">
+          <li class="mb-2"><a href="#">Submit Your Complaint</a></li>
+          <li class="mb-2"><a href="#">Our Locations</a></li>
+          <li class="mb-2"><a href="#">Blogs</a></li>
+          <li class="mb-2"><a href="#">Bank Discounts</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- food image -->
+    <img src="./images/footer.webp" class="footer-food d-block w-100" alt="Our food">
+
+    <div class="footer-bar d-flex flex-wrap justify-content-center align-items-center gap-2 text-white">
+      <span><strong>indolj</strong> <small>FROM</small> <strong>keenu</strong></span>
+      <span>|</span>
+      <a href="#" class="text-white fw-semibold">PRIVACY POLICY</a>
+      <span>|</span>
+      <a href="#" class="text-white fw-semibold">FAQS</a>
+    </div>
+  </footer>
+
+  <!-- floating buttons -->
+  <a href="#searchArea" class="add-btn float-btn position-fixed bottom-0 start-0 m-3" aria-label="Go to search">
+    <i class="bi bi-search"></i>
+  </a>
+  <a href="#" class="add-btn float-btn position-fixed bottom-0 end-0 m-3" aria-label="Back to top">
+    <i class="bi bi-chevron-up"></i>
+  </a>
+
+  <script>
+    // category scroll
+    function slideCategories(direction) {
+      const box = document.getElementById('categories');
+      box.scrollBy({ left: direction * box.clientWidth, behavior: 'smooth' });
+    }
+  </script>
+
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- animation js -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // card animation
+    if (window.AOS) {
+      document.querySelectorAll('.row > .col > .card').forEach(function (card, i) {
+        card.parentElement.setAttribute('data-aos', 'fade-up');
+        card.parentElement.setAttribute('data-aos-delay', (i % 4) * 100);   // delay
+      });
+      AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 40 });
+      window.addEventListener('load', function () { AOS.refresh(); });
+    }
+
+    // stars
+    const starBox = document.getElementById('stars');
+    for (let i = 0; i < 35; i++) {
+      const star = document.createElement('span');
+      star.textContent = '★';
+      star.style.left = Math.random() * 98 + '%';
+      star.style.fontSize = 8 + Math.random() * 12 + 'px';
+      star.style.animationDuration = 6 + Math.random() * 6 + 's';
+      star.style.animationDelay = -Math.random() * 12 + 's';
+      starBox.appendChild(star);
+    }
+  </script>
+  <script>
+    // menu on hover
+    if (window.matchMedia('(hover: hover)').matches) {
+      document.getElementById('menuBtn').addEventListener('mouseenter', function () {
+        bootstrap.Offcanvas.getOrCreateInstance('#sideMenu').show();
+      });
+    }
+  </script>
+</body>
+</html>
